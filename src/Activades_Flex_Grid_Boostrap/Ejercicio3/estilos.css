@@ -1,0 +1,56 @@
+.Caja1{
+    display: flex;
+    background-color: #09FF67;
+    color: black;
+    width: 200px;
+    height: 250px;
+    justify-content: center;
+    align-items: center;
+}
+
+.Caja2{
+    display: flex;
+    background-color: tomato;
+    color: black;
+    width: 250px;
+    height: 280px;
+    margin-bottom: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.Caja3{
+    display: flex;
+    background-color: silver ;
+    color: black;
+    width: 250px;
+    height: 280px;
+    justify-content: center;
+    align-items: center;
+}
+
+.Caja4{
+    display: flex;
+    background-color: cyan;
+    color: black;
+    width: 200px;
+    height: 250px;
+    justify-content: center;
+    align-items: center;
+}
+
+.flex-box{
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.contenedor-grid{
+    display: grid;
+    grid-auto-flow: column;
+    text-align: center;
+}
+
+.contenedor{
+    width: 800px;
+}

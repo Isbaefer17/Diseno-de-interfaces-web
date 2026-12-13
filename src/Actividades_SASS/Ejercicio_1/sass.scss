@@ -1,0 +1,20 @@
+$colorDeFondoPrimario : #09FF67;
+$colorDeTexto : white;
+$borde : 2px solid black;
+$tamanyoDeTexto: 50px;
+
+$colorDeFondoSecundario : blue;
+
+@mixin fondoYColorTexto ($colorFondo, $colorTexto, $tamanyoTexto){
+    background-color: $colorFondo;
+    color: $colorTexto;
+    font-size: $tamanyoTexto;
+}
+
+.text-box-primary{
+    @include fondoYColorTexto($colorDeFondoPrimario, $colorDeTexto, $tamanyoDeTexto);
+}
+
+.text-box-secondary{
+    @include fondoYColorTexto($colorDeFondoSecundario, $colorDeTexto, $tamanyoDeTexto);
+}

@@ -1,0 +1,33 @@
+section{
+    background-color: green;
+    width: 50px;
+    height: 50px;
+    animation-name: mover_caja;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes mover_caja {
+    0%{
+        background-color: red;
+    }
+    25%{
+        background-color: yellow;
+        margin-left: 300px;
+        margin-top: 0px;
+    }
+    50%{
+        background-color: blue;
+        margin-left: 300px;
+        margin-top: 300px;
+    }
+    75%{
+        background-color: deeppink;
+        margin-left: 0px;
+        margin-top: 300px;
+    }
+    100%{
+        margin-top: 0px;
+        background-color: green;
+    }
+}

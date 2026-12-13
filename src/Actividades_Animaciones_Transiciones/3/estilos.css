@@ -1,0 +1,115 @@
+html{
+    text-align: center;
+}
+.barra{
+    border: 2px solid black;
+    width: 95%;
+}
+
+.estadoCarga{
+    background-color: #09FF67;
+    height: 40px;
+    animation-name: barraCarga;
+    animation-duration: 70s;
+    animation-iteration-count: infinite;
+    animation:
+        barraCarga 70s linear forwards,
+        desaparecer 0.5s 70s forwards;
+}
+
+.carga100{
+    color: black;
+    opacity: 0;
+    animation: tequila 0.1s 70s forwards;
+}
+
+@keyframes desaparecer {
+    to {
+        opacity: 0;
+    }
+}
+
+@keyframes tequila{
+    to{
+        opacity: 1;
+    }
+}
+
+@keyframes barraCarga {
+    0%{
+        width: 0%;
+    }
+    5%{
+        width: 5%;
+    }
+    10%{
+        width: 10%;
+    }
+    15%{
+        width: 15%;
+    }
+    20%{
+        width: 20%;
+    }
+    25%{
+        background-color: #09EFA0;
+        width: 25%;
+    }
+    30%{
+        width: 30%;
+    }
+    35%{
+        width: 35%;
+    }
+    40%{
+        width: 40%;
+    }
+    45%{
+        width: 45%;
+    }
+    50%{
+        background-color: #09DFCA;
+        width: 50%;
+    }
+    55%{
+        width: 55%;
+    }
+    60%{
+        width: 60%;
+    }
+    65%{
+        width: 65%;
+    }
+    70%{
+        width: 70%;
+    }
+    75%{
+        background-color: #09CFFF;
+        width: 75%;
+    }
+    80%{
+        width: 80%;
+    }
+    85%{
+        width: 85%;
+    }
+    90%{
+        width: 90%;
+    }
+    95%{
+        width: 95%;
+    }
+    97%{
+        width: 99%;
+    }
+    98%{
+        width: 99%;
+    }
+    99%{
+        width: 99%;
+    }
+    100%{
+        background-color: #099FFF;
+        width: 100%;
+    }
+}

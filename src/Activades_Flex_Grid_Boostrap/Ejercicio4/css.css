@@ -1,0 +1,35 @@
+p{
+    display: flex;
+    background-color: aquamarine;
+    width: 100px;
+    height: 100px;
+    justify-content: center;
+    align-items: center;
+}
+
+.nowrap{
+    display: flex;
+    border: 2px solid red;
+    flex-wrap: nowrap;
+    gap: 5px;
+    width: 40%;
+    justify-content: center;
+}
+
+.wrap{
+    display: flex;
+    border: 2px solid blue;
+    width: 40%;
+    gap: 5px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.wrap_reverse{
+    display: flex;
+    border: 2px solid green;
+    width: 40%;
+    gap: 5px;
+    flex-wrap: wrap-reverse;
+    justify-content: center;
+}

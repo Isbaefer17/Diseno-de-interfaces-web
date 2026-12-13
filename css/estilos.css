@@ -1,0 +1,272 @@
+html{
+    font-family: "Comic Sans MS";
+    font-size: 17px;
+    color: #243447;
+    background-color: #243447 ;
+}
+
+img{
+    border: 2.5px solid #35566F;
+    width: 361px;
+    height: 201px;
+}
+
+a{
+    color: #243447;
+    text-decoration: none;
+}
+
+a:hover{
+    color: blue;
+    text-decoration: underline;
+}
+
+h1{
+    color: #65C3B5;
+    font-family: "Inknut Antiqua" ;
+    font-size: 33px;
+    text-align: center;
+    margin: 20px;
+}
+
+h2{
+    color: #E6B566;
+    font-family: "Labrada";
+    font-size: 28px;
+}
+
+h3{
+    color: #8065B2;
+    font-family: "Inter";
+    font-size: 23px;
+    
+}
+
+nav{
+    border: 2.5px solid #35566F;
+    margin: 0 auto 25px auto;
+    width: 95%;
+}
+
+nav ul{
+    display: flex;
+    justify-content:space-around;
+    align-items: center;
+    list-style: none;
+}
+
+video{
+    width: 90%;
+}
+
+.inicioImagen{
+    border: 0px;
+    width: 61.74px;
+    height: 54px;
+}
+
+.botonNavPrincipal{
+    display: flex;              
+    justify-content: center;    
+    align-items: center;
+    width: 146px;
+    height: 32px;
+    border-radius: 5px;
+    background-color: #35566F;
+    color: #D5E0E8;
+}
+
+.botonNavPrincipal:hover {
+    background-color: #477B99;
+    color: #D5E0E8;
+    animation: ampliarBoton 0.25s linear forwards;
+}
+
+.botonNavPrincipal:active {
+    background-color: #65C3B5;
+    color: #17324D;
+}
+
+.botonNavSecundario{
+    display: flex;              
+    justify-content: center;    
+    align-items: center;
+    width: 146px;
+    height: 32px;
+    border-radius: 5px;
+    background-color: #35566F;
+    color: #D5E0E8;
+}
+
+.botonNavSecundario:hover {
+    background-color: #477B99;
+    color: #D5E0E8;
+    animation: ampliarBoton 0.25s linear forwards;
+}
+
+.botonNavSecundario:active {
+    background-color: #E6B566;
+    color: #17324D;
+}
+
+.menuIndex{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    align-items: center;
+    gap: 30px 20px;
+}
+
+.imagenMasboton{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+}
+
+.sectionTema{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding-bottom: 35px;
+    background-color: #35566F;
+}
+
+.articuloTema{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 95%;
+    background-color: #D5E0E8;
+    padding: 20px;
+}
+
+.articuloTema > *{
+    margin: 0px;
+}
+
+.barraNavegadoraDeSeccion ul{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    list-style: none;
+}
+
+.logo{
+    width: 71px;
+    height: 64px;
+}
+
+@keyframes ampliarBoton {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(1.1);
+    }
+}
+
+@media (max-width: 1150px) {
+    nav ul, .barraNavegadoraDeSeccion ul {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        justify-items: center;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    video{
+        width: 90%;
+    }
+
+    .menuIndex {
+        grid-template-columns: repeat(2, 1fr);
+        width: 95%;
+        margin: 0 auto 30px auto;
+    }
+
+    .sectionTema {
+        width: 95%;
+        margin: 0 auto;
+        padding: 20px;
+        box-sizing: border-box;
+    }
+
+    .articuloTema {
+        width: 100%;
+        box-sizing: border-box;
+    }
+}
+
+@media (max-width: 768px) {
+    h1 {
+        line-height: 1.3;
+        padding: 0 15px;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    video{
+        width: 90%;
+    }
+
+    audio{
+        width: 90%;
+    }
+
+    .menuIndex {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+        width: 90%;
+        margin: 0 auto 30px auto;
+    }
+
+    .imagenMasboton {
+        width: 100%;
+        max-width: 340px;
+    }
+
+    .imagenMasboton img {
+        width: 100%;
+        height: auto;
+    }
+
+    .sectionTema {
+        width: 95%;
+        margin: 0 auto 30px auto;
+        padding: 15px 10px 25px 10px;
+        gap: 20px;
+    }
+
+    .sectionTema h2 {
+        text-align: center;
+    }
+
+    .articuloTema,
+    .articuloTema:first-of-type {
+        align-self: center;
+        width: 95%;
+        padding: 15px;
+    }
+
+    .articuloTema a {
+        word-break: break-word;
+    }
+
+    .barraNavegadoraDeSeccion ul{
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+}
